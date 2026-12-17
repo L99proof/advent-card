@@ -1,5 +1,5 @@
 # advent-card
-this is my cool nfc buisness card of doom!
+this is my cool nfc buisness card of doom(actually more like a chip off doom but still)!
 it can slap a link on to anyone's phone you put it near.
 For example tap it on someon'es phone and Never Gonna Give You Up by Rick Astley apears on their screen
 (there is a lot more things you can do with a nfc tags but, y'know links the coolest part). 
